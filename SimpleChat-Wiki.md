@@ -1,5 +1,3 @@
-# SimpleChat
-
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/Version-2.0-green.svg)](https://github.com/moeluoyu/SimpleChat)
 [![Platform](https://img.shields.io/badge/Platform-Spigot%2FBukkit-orange.svg)](https://www.spigotmc.org/)
