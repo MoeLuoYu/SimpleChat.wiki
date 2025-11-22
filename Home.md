@@ -48,6 +48,7 @@
 | `/simplechat about` | 显示插件信息 | `simplechat.admin` |
 | `/msg <玩家> <消息>` | 发送私聊消息 | 无 |
 | `/reply <消息>` | 回复私聊消息 | 无 |
+| `/say <消息>` | 使用/say命令发布消息 | 无 |
 
 ## 🔗 链接
 
