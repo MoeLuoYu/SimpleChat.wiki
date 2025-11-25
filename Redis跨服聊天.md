@@ -51,8 +51,8 @@ redis-chat:
 ## 使用步骤
 
 1. **安装Redis服务器**
-    - 在您的服务器或独立机器上安装Redis
-    - 确保Redis服务器已启动并可从Minecraft服务器访问
+    - 在您的服务器或独立机器上安装Redis并确保版本≥6.0
+    - 确保Redis服务器已启动并可从Minecraft所在服务器访问（推荐本地连接，延迟低效果好）
 
 2. **配置Redis连接信息**
     - 编辑`config.yml`文件中的`redis-chat`部分
